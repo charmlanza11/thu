@@ -69,7 +69,6 @@ Detail-oriented administrative assistant with over 10 years of experience in hea
 - MS Office (Excel, Word)
 - PC troubleshooting
 - Learning Python, Git and GitHub
-- Mysql Workbench
 
 ---
 
