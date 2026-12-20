@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美陳 ChenMei · Administrative Assistant</title>
+<meta name="description" content="Resume of 美陳 (ChenMei), administrative assistant with 10+ years in healthcare, automotive and sales operations.">
+<style>
+  :root {
+    --teal: #1f8fa3;
+    --teal-light: #7ccbdc;
+    --teal-dark: #1c6f80;
+    --side: #262626;
+    --ink: #222;
+    --muted: #6b6b6b;
+    --paper: #fff;
+    --bg: #eef3f5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang TC", "Microsoft JhengHei", sans-serif;
+  }
+  .page {
+    max-width: 1040px;
+    margin: 40px auto;
+    background: var(--paper);
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.08);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  main { padding: 48px 44px 40px; }
+  aside { background: var(--side); color: #eee; padding: 40px 32px; }
+
+  h1 { font-size: 44px; margin: 0; letter-spacing: 2px; }
+  h1 small { font-size: 22px; font-weight: 500; color: var(--muted); letter-spacing: 0; margin-left: 10px; }
+  .role { color: var(--teal); font-weight: 700; letter-spacing: 1.5px; margin: 6px 0 28px; }
+
+  .profile {
+    background: var(--teal-light);
+    margin: 0 -44px 36px;
+    padding: 22px 44px;
+    position: relative;
+  }
+  .profile .tag {
+    position: absolute; top: -16px; left: 0;
+    background: var(--teal-light); color: #fff;
+    font-weight: 700; letter-spacing: 1px;
+    padding: 4px 28px 4px 26px;
+    clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%);
+  }
+  .profile p { margin: 0; }
+
+  h2 {
+    font-size: 18px; letter-spacing: 1.5px; text-transform: uppercase;
+    display: flex; align-items: center; gap: 14px; margin: 0 0 22px;
+  }
+  h2::after { content: ""; flex: 1; height: 2px; background: currentColor; }
+  aside h2 { margin-top: 32px; color: #fff; }
+  aside h2:first-of-type { margin-top: 28px; }
+
+  .timeline { position: relative; padding-left: 96px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 80px; top: 8px; bottom: 8px;
+    width: 3px; background: var(--ink);
+  }
+  .job { position: relative; margin-bottom: 26px; }
+  .job::before {
+    content: ""; position: absolute; left: -26px; top: 4px;
+    width: 14px; height: 14px; border: 3px solid var(--ink); border-radius: 50%; background: #fff;
+  }
+  .years {
+    position: absolute; left: -96px; top: 0; width: 56px; text-align: right;
+    font-size: 13px; color: var(--muted); line-height: 1.4;
+  }
+  .job h3 { margin: 0; font-size: 17px; }
+  .company { margin: 0; }
+  .place { margin: 0 0 6px; color: var(--muted); font-size: 14px; }
+  .job ul { margin: 0; padding-left: 20px; }
+  .job li { margin: 3px 0; font-size: 15px; }
+
+  .photo {
+    display: block; width: 190px; height: 190px; object-fit: cover; object-position: 50% 22%;
+    margin: 0 auto; border: 3px solid var(--teal); box-shadow: 0 0 18px rgba(31,143,163,.6);
+  }
+  .contact { list-style: none; padding: 0; margin: 0; }
+  .contact li { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; font-size: 15px; }
+  .contact .ic {
+    flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--teal);
+    display: grid; place-items: center; font-size: 16px;
+  }
+  .contact a { color: #eee; text-decoration: none; word-break: break-all; }
+  .contact a:hover { color: var(--teal-light); }
+
+  .edu { margin-bottom: 16px; font-size: 15px; }
+  .edu b { color: #fff; display: block; }
+  .edu span { color: #9a9a9a; font-size: 14px; }
+
+  h4 { color: var(--teal-light); margin: 14px 0 6px; letter-spacing: 1px; text-transform: uppercase; font-size: 14px; }
+  .dots { list-style: none; padding: 0; margin: 0; }
+  .dots li { position: relative; padding-left: 18px; margin: 5px 0; font-size: 15px; }
+  .dots li::before {
+    content: ""; position: absolute; left: 0; top: .6em;
+    width: 8px; height: 8px; border-radius: 50%; background: var(--teal);
+  }
+
+  .project h3 { margin: 0 0 4px; font-size: 17px; }
+  .project p { margin: 0 0 12px; font-size: 15px; }
+  .project img { display: block; width: 100%; min-height: 60px; border: 1px solid #ddd; border-radius: 4px; background: #fafafa; }
+  .project .links { margin-top: 10px; }
+  .project .links a { color: var(--teal-dark); }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin: -20px 0 40px; }
+
+  @media (max-width: 820px) {
+    .page { grid-template-columns: 1fr; margin: 0; border-radius: 0; }
+    aside { order: -1; }
+    main { padding: 32px 22px; }
+    .profile { margin: 0 -22px 32px; padding: 22px; }
+    h1 { font-size: 36px; }
+    .timeline { padding-left: 30px; }
+    .timeline::before { left: 8px; }
+    .job::before { left: -28px; }
+    .years { position: static; width: auto; text-align: left; }
+    .years br { display: none; }
+  }
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; box-shadow: none; }
+    footer { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h1>美陳<small>ChenMei</small></h1>
+    <p class="role">ADMINISTRATIVE ASSISTANT</p>
+
+    <section class="profile">
+      <span class="tag">PROFILE</span>
+      <p>Detail-oriented administrative assistant with over 10 years of experience in healthcare, automotive and sales operations in the Philippines and Qatar. Skilled in sales and revenue reporting, insurance claims and billing, and keeping daily office work running smoothly. Currently studying for a Master's in Business Administration at Tunghai University. Available for part-time and shift work.</p>
+    </section>
+
+    <h2>Work Experience</h2>
+    <div class="timeline">
+      <div class="job">
+        <div class="years">2023<br>2025</div>
+        <h3>Sales Admin Assistant</h3>
+        <p class="company">Friendlycare Foundation Inc.</p>
+        <p class="place">Mandaluyong City, Philippines</p>
+        <ul>
+          <li>Prepared daily and monthly clinic sales reports and quarterly / annual revenue reports with period comparisons.</li>
+          <li>Produced individual sales reports for each marketing staff member for monthly performance meetings.</li>
+          <li>Secured permits for annual medical check-ups held by mobile clinics at partner companies.</li>
+          <li>Supported the sales team with correspondence, calls, meetings and minutes; managed monthly petty cash.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="years">2020<br>2023</div>
+        <h3>PhilHealth Assistant</h3>
+        <p class="company">Our Lady of Lourdes Hospital</p>
+        <p class="place">Sta. Mesa, Manila, Philippines</p>
+        <ul>
+          <li>Processed PhilHealth claims for admitted patients from preparation through submission.</li>
+          <li>Computed and applied benefits before discharge so final bills were accurate.</li>
+          <li>Assigned and verified ICD-10 diagnosis and RVS procedure codes to set correct case rates.</li>
+          <li>Advised patients and families on membership, eligibility, benefits and requirements.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="years">2015<br>2018</div>
+        <h3>Service Administration Assistant</h3>
+        <p class="company">Alfardan Premier Motors LLC (Jaguar Land Rover)</p>
+        <p class="place">Doha, Qatar</p>
+        <ul>
+          <li>Prepared daily workshop and body shop reports, and monthly technician productivity, efficiency and utilization reports.</li>
+          <li>Generated weekly work-in-progress reports for service advisors and the service manager.</li>
+          <li>Prepared service costing, billed internal jobs and calculated monthly incentives for advisors and technicians.</li>
+          <li>Routed workshop issues (equipment faults, tool needs) to the right people and handled office supply procurement.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="years">2014<br>2015</div>
+        <h3>Customer Relations Officer</h3>
+        <p class="company">Toyota Tacloban Leyte, Inc.</p>
+        <p class="place">Tacloban City, Philippines</p>
+        <ul>
+          <li>Called customers after each service visit and prepared customer follow-up reports.</li>
+          <li>Resolved help-desk complaints and logged them for management review.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 style="margin-top:36px">Projects</h2>
+    <div class="project">
+      <h3>Database Design · MySQL Workbench</h3>
+      <p>Designed a relational database in MySQL Workbench: tables, keys and relationships, drawn as an ER diagram and exported as a SQL script.</p>
+      <a href="my-database-diagram.png"><img src="my-database-diagram.png" alt="ER diagram made in MySQL Workbench"></a>
+      <p class="links">📄 <a href="my-database.sql">SQL script</a> · <a href="my-database.mwb">Workbench model</a></p>
+    </div>
+  </main>
+
+  <aside>
+    <img class="photo" src="profile.jpg" alt="Photo of ChenMei">
+
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li><span class="ic">✉️</span><a href="mailto:charmlanza@gmail.com">charmlanza@gmail.com</a></li>
+      <li><span class="ic">📍</span>Taichung, Taiwan</li>
+    </ul>
+
+    <h2>Education</h2>
+    <div class="edu"><b>Master's Program, Business Administration</b>Tunghai University, Taiwan<br><span>Sep 2026 – Jun 2027 (in progress)</span></div>
+    <div class="edu"><b>Mandarin Chinese Program</b>Tunghai University Chinese Language Center<br><span>Feb 2025 – Aug 2026</span></div>
+    <div class="edu"><b>B.S. Information Technology</b>AMA Computer College, Tacloban City<br><span>2007 – 2011</span></div>
+
+    <h2>Skills</h2>
+    <h4>Professional</h4>
+    <ul class="dots">
+      <li>Office administration</li>
+      <li>Sales &amp; revenue reporting</li>
+      <li>Billing &amp; invoice preparation</li>
+      <li>PhilHealth claims, ICD-10 / RVS coding</li>
+      <li>Customer service &amp; complaint handling</li>
+    </ul>
+    <h4>Technical</h4>
+    <ul class="dots">
+      <li>MS Office (Excel, Word)</li>
+      <li>PC troubleshooting</li>
+      <li>MySQL &amp; MySQL Workbench</li>
+      <li>Learning Python, Git and GitHub</li>
+    </ul>
+
+    <h2>Languages</h2>
+    <ul class="dots">
+      <li>English — fluent</li>
+      <li>Filipino — native</li>
+      <li>Mandarin — basic (studying)</li>
+    </ul>
+  </aside>
+</div>
+<footer>© 2026 美陳 ChenMei</footer>
+</body>
+</html>
